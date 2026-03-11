@@ -1,0 +1,90 @@
+{
+  "backgroundFile": "backroom",
+  "levelName": "NNNel_level",
+  "northDoor": "none",
+  "southDoor": "NNel_level",
+  "westDoor": "none",
+  "eastDoor": "none",
+
+  "northLock": "false",
+  "southLock": "false",
+  "westLock": "false",
+  "eastLock": "false",
+
+  "location": "0, -1440",
+  "entities": [
+        {
+            "gameObject": "BlockBrick",
+            "location": "252, 64"
+        },
+        {
+            "gameObject": "BlockBrick",
+            "location": "252, 128"
+        },
+        {
+            "gameObject": "BlockBrick",
+            "location": "252, 320"
+        },
+        {
+            "gameObject": "BlockBrick",
+            "location": "252, 384"
+        },
+        {
+            "gameObject": "BlockBrick",
+            "location": "450, 64"
+        },
+        {
+            "gameObject": "BlockBrick",
+            "location": "450, 128"
+        },
+        {
+            "gameObject": "BlockBrick",
+            "location": "450, 320"
+        },
+        {
+            "gameObject": "BlockBrick",
+            "location": "450, 384"
+        },
+        {
+            "gameObject": "ItemRupee",
+            "location": "100, 100"
+        },
+        {
+            "gameObject": "ItemRupee",
+            "location": "650, 100"
+        },
+        {
+            "gameObject": "ItemRupee",
+            "location": "100, 400"
+        },
+        {
+            "gameObject": "EnemyBowser",
+            "location": "80, 100"
+        },
+        {
+            "gameObject": "EnemyBowser",
+            "location": "180, 100"
+        },
+        {
+            "gameObject": "EnemyBowser",
+            "location": "650, 100"
+        },
+        {
+            "gameObject": "EnemyBowser",
+            "location": "550, 100"
+        },
+        {
+            "gameObject": "EnemyGoomba",
+            "location": "258, 256"
+        },
+        {
+            "gameObject": "EnemyGoomba",
+            "location": "258, 200"
+        },
+        {
+            "gameObject": "FirePickup",
+            "location": "550, 400"
+        }
+    ]
+
+}

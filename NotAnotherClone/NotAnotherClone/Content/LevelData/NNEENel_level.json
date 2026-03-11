@@ -1,0 +1,82 @@
+{
+  "backgroundFile": "backroom",
+  "levelName": "NNEENel_level",
+  "northDoor": "none",
+  "southDoor": "NNEEeL_level",
+  "westDoor": "none",
+  "eastDoor": "none",
+
+  "northLock": "false",
+  "southLock": "false",
+  "westLock": "false",
+  "eastLock": "false",
+
+  "location": "1600, -1440",
+  "entities": [
+        //Add the win con here
+        {
+            "gameObject": "BlockBrick",
+            "location": "252, 64"
+        },
+        {
+            "gameObject": "BlockBrick",
+            "location": "252, 128"
+        },
+        {
+            "gameObject": "BlockBrick",
+            "location": "252, 192"
+        },
+        {
+            "gameObject": "BlockBrick",
+            "location": "252, 256"
+        },
+        {
+            "gameObject": "BlockBrick",
+            "location": "252, 320"
+        },
+        {
+            "gameObject": "BlockBrick",
+            "location": "252, 384"
+        },
+        {
+            "gameObject": "BlockBrick",
+            "location": "450, 64"
+        },
+        {
+            "gameObject": "BlockBrick",
+            "location": "450, 128"
+        },
+        {
+            "gameObject": "BlockBrick",
+            "location": "450, 192"
+        },
+        {
+            "gameObject": "BlockBrick",
+            "location": "450, 256"
+        },
+        {
+            "gameObject": "BlockBrick",
+            "location": "450, 320"
+        },
+        {
+            "gameObject": "BlockBrick",
+            "location": "450, 384"
+        },
+        {
+            "gameObject": "EnemyBowser",
+            "location": "380, 64"
+        },
+        {
+            "gameObject": "EnemyBowser",
+            "location": "320, 64"
+        },
+        {
+            "gameObject": "EnemyGoomba",
+            "location": "320, 256"
+        },
+        {
+            "gameObject": "EnemyGoombaBlue",
+            "location": "380, 256"
+        }
+    ]
+}

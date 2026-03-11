@@ -1,0 +1,59 @@
+{
+  "backgroundFile": "backroom",
+  "levelName": "Eel_level",
+  "northDoor": "ENel_level",
+  "southDoor": "none",
+  "westDoor": "entryLevel",
+  "eastDoor": "none",
+
+  "northLock": "false",
+  "southLock": "false",
+  "westLock": "false",
+  "eastLock": "false",
+
+  "location": "800, 0",
+  "entities": [
+    {
+      "gameObject": "BlockBlank",
+      "location": "450, 64"
+    },
+    {
+      "gameObject": "BlockBlank",
+      "location": "450, 384"
+    },
+    {
+      "gameObject": "BlockBlank",
+      "location": "252, 64"
+    },
+    {
+      "gameObject": "BlockBlank",
+      "location": "252, 384"
+    },
+    {
+      "gameObject": "EnemyWitch",
+      "location": "150, 100"
+    },
+    {
+      "gameObject": "ItemRupee",
+      "location": "100, 384"
+    },
+    {
+      "gameObject": "ItemRupee",
+      "location": "700, 70"
+    },
+    {
+      "gameObject": "EnemyPeach",
+      "location": "550, 64"
+    },
+    {
+      "gameObject": "EnemyPlant",
+      "location": "450, 144"
+    },
+    {
+      "gameObject": "WandPickup",
+      "location": "600, 380"
+    }
+  ]
+
+}
+

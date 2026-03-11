@@ -1,0 +1,9 @@
+{
+  "spriteFile": "blankBackground",
+  "padding": 0,
+  "width": 2005,
+  "height": 1200,
+  "pixelsPerUnit": .56,
+  "startWidth": 0,
+  "startHeight": 5
+}

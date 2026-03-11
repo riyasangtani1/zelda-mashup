@@ -1,0 +1,66 @@
+{
+  "backgroundFile": "backroom",
+  "levelName": "ENel_level",
+  "northDoor": "none",
+  "southDoor": "Eel_level",
+  "westDoor": "none",
+  "eastDoor": "none",
+
+  "northLock": "false",
+  "southLock": "false",
+  "westLock": "false",
+  "eastLock": "false",
+
+  "location": "800, -480",
+  "entities": [
+        {
+            "gameObject": "BlockCloud",
+            "location": "450, 60"
+        },
+        {
+            "gameObject": "BlockCloud",
+            "location": "450, 120"
+        },
+        {
+            "gameObject": "BlockCloud",
+            "location": "450, 180"
+        },
+        {
+            "gameObject": "BlockCloud",
+            "location": "450, 260"
+        },
+        {
+            "gameObject": "BlockCloud",
+            "location": "450, 320"
+        },
+        {
+            "gameObject": "BlockCloud",
+            "location": "450, 380"
+        },
+        {
+            "gameObject": "BlockCloud",
+            "location": "252, 260"
+        },
+        {
+            "gameObject": "EnemyPlant",
+            "location": "260, 350"
+        },
+        {
+            "gameObject": "ItemHeart",
+            "location": "100, 380"
+        },
+        {
+            "gameObject": "EnemyWitch",
+            "location": "180, 80"
+        },
+        {
+            "gameObject": "EnemyGoombaBlue",
+            "location": "600, 250"
+        },
+        {
+            "gameObject": "EnemyGoombaBlue",
+            "location": "650, 250"
+        }
+    ]
+
+}

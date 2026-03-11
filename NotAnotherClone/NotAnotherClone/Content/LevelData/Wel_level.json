@@ -1,0 +1,63 @@
+{
+  "backgroundFile": "backroom",
+  "levelName": "Wel_level",
+  "northDoor": "none",
+  "southDoor": "SWel_level",
+  "westDoor": "WWel_level",
+  "eastDoor": "entryLevel",
+
+  "northLock": "false",
+  "southLock": "false",
+  "westLock": "false",
+  "eastLock": "false",
+
+  "location": "-800, 0",
+  "entities": [
+    {
+      "gameObject": "BlockBrick",
+      "location": "115, 100"
+    },
+    {
+      "gameObject": "BlockBrick",
+      "location": "180, 100"
+    },
+    {
+      "gameObject": "BlockBrick",
+      "location": "180, 165"
+    },
+    {
+      "gameObject": "BlockBrick",
+      "location": "180, 230"
+    },
+    {
+      "gameObject": "EnemyPlant",
+      "location": "250, 250"
+    },
+    {
+      "gameObject": "BlockBrick",
+      "location": "500, 100"
+    },
+    {
+      "gameObject": "BlockBrick",
+      "location": "500, 164"
+    },
+    {
+      "gameObject": "BlockBrick",
+      "location": "500, 228"
+    },
+    {
+      "gameObject": "BlockBrick",
+      "location": "500, 292"
+    },
+    {
+      "gameObject": "EnemyGoomba",
+      "location": "245, 200"
+    },
+    {
+      "gameObject": "ItemHeart",
+      "location": "270, 105"
+    }
+
+  ]
+
+}

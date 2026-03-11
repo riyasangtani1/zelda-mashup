@@ -1,0 +1,9 @@
+{
+  "spriteFile": "itemsSpriteSheet",
+  "padding": 0,
+  "width": 8,
+  "height": 16,
+  "pixelsPerUnit": 0.3,
+  "startWidth": 240,
+  "startHeight": 0
+}

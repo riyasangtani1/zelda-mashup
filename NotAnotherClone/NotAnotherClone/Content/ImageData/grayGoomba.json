@@ -1,0 +1,9 @@
+{
+  "spriteFile": "enemies (1)",
+  "padding": 0,
+  "width": 18,
+  "height": 18,
+  "pixelsPerUnit": ".5",
+  "startWidth": 190,
+  "startHeight": 79
+}

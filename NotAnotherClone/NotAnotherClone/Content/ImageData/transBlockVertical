@@ -1,0 +1,9 @@
+{
+  "spriteFile": "transparentBlock3",
+  "padding": 0,
+  "width": 16,
+  "height": 32,
+  "pixelsPerUnit": 0.25,
+  "startWidth": 21,
+  "startHeight": 22
+}

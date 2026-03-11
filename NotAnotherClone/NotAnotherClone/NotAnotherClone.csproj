@@ -1,0 +1,423 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net6.0</TargetFramework>
+    <RollForward>Major</RollForward>
+    <PublishReadyToRun>false</PublishReadyToRun>
+    <TieredCompilation>false</TieredCompilation>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Icon.ico</ApplicationIcon>
+    <AnalysisLevel>6.0-recommended</AnalysisLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="Content\ImageData\Empty.json" />
+    <None Remove="Content\ImageData\hudBackground.json" />
+    <None Remove="Content\ImageData\rupee.json" />
+    <None Remove="Content\ImageData\transBlockHorizontal" />
+    <None Remove="Content\ImageData\transBlockVertical" />
+    <None Remove="Content\ImageData\UIHeartEmpty.json" />
+    <None Remove="Content\ImageData\UIHeartFull.json" />
+    <None Remove="Icon.ico" />
+    <None Remove="Icon.bmp" />
+    <None Remove="Content\ImageData\mysteryBlock2 %28copy%29.json" />
+    <None Remove="Content\ImageData\blankBlock2.json" />
+    <None Remove="Content\floor.png" />
+    <None Remove="Content\boomerangSpritesheet.png" />
+    <None Remove="Content\boomerang.png" />
+    <None Remove="Content\ImageData\muteButton.json" />
+    <None Remove="Content\muteButton.png" />
+    <None Remove="Content\muteButton2.png" />
+    <None Remove="Content\ImageData\muteButton %28copy%29.json" />
+    <None Remove="Content\ImageData\evilPeach.json" />
+    <None Remove="Content\ImageData\peachFire.json" />
+    <None Remove="Content\ImageData\peachFire2.json" />
+    <None Remove="Content\ImageData\evilPeach %28copy%29.json" />
+    <None Remove="Content\ImageData\peachWitch %28copy%29.json" />
+    <None Remove="Content\ImageData\squidEnemy.json" />
+    <None Remove="Content\ImageData\squidEnemy %28copy%29.json" />
+    <None Remove="Content\ImageData\peachFire %28copy%29.json" />
+    <None Remove="Content\InventoryDisplay.png" />
+    <None Remove="Content\ImageData\blueGoomba %28copy%29.json" />
+    <None Remove="Content\LevelData\Sel_level.json" />
+    <None Remove="Content\ImageData\cloudMonster.json" />
+    <None Remove="Content\Peach Sound Effect.mp3" />
+    <None Remove="Content\ImageData\itemStarRainbow.json" />
+    <None Remove="Content\ImageData\itemStarRainbow %28copy%29.json" />
+    <None Remove="Content\ImageData\blankBlock.json" />
+    <None Remove="Content\ImageData\brickWall.json" />
+    <None Remove="Content\ImageData\Clock.json" />
+    <None Remove="Content\ImageData\cloudBlock2.json" />
+    <None Remove="Content\ImageData\cloudBlock.json" />
+    <None Remove="Content\ImageData\goomba.json" />
+    <None Remove="Content\ImageData\grassyBlock.json" />
+    <None Remove="Content\ImageData\grassyBlock %28copy%29.json" />
+    <None Remove="Content\ImageData\itemArrow.json" />
+    <None Remove="Content\ImageData\itemMushroom.json" />
+    <None Remove="Content\ImageData\itemRedCandle.json" />
+    <None Remove="Content\ImageData\itemSword.json" />
+    <None Remove="Content\ImageData\Ladder.json" />
+    <None Remove="Content\ImageData\roomPretty.json" />
+    <None Remove="Content\ImageData\roomPretty2.json" />
+    <None Remove="Content\ImageData\transBlock2.json" />
+    <None Remove="Content\ImageData\mysteryBlock.json" />
+    <None Remove="Content\ImageData\mysteryBox.json" />
+    <None Remove="Content\mushroom.png" />
+    <None Remove="Content\Britney Spears - Toxic %28Karaoke Version%29-[AudioTrimmer.com].mp3" />
+    <None Remove="Content\levelTwo.png" />
+    <None Remove="Content\muteButton3.png" />
+    <None Remove="Content\floor2.jpeg" />
+    <None Remove="Content\grassyBlock.png" />
+    <None Remove="Content\peachFire.png" />
+    <None Remove="Content\arrow.png" />
+    <None Remove="Content\ink.jpg" />
+    <None Remove="Content\fireworkWand.png" />
+    <None Remove="Content\transBlock.jpeg" />
+    <None Remove="Content\floor3.jpeg" />
+    <None Remove="Content\inkFramesReversed.png" />
+    <None Remove="Content\blankBackground.png" />
+    <None Remove="Content\mysteryBox.jpeg" />
+    <None Remove="Content\dancingqueen.mp3" />
+    <None Remove="Content\magicalBoomerang.png" />
+    <None Remove="Content\funMusic.png" />
+    <None Remove="Content\transBlock.png" />
+    <None Remove="Content\backroom.png" />
+    <None Remove="Content\RedCandle.png" />
+    <None Remove="Content\levelOne.png" />
+    <None Remove="Content\ink2.png" />
+    <None Remove="Content\ogBackroom.png" />
+    <None Remove="Content\transparentBlock.jpeg" />
+    <None Remove="Content\transparentBlock.png" />
+    <None Remove="Content\transparentBlock2.avif" />
+    <None Remove="Content\brickWall.png" />
+    <None Remove="Content\Sword.png" />
+    <None Remove="Content\linkArrow.mp3" />
+    <None Remove="Content\Panic! At The Disco - High Hopes %28Karaoke Version%29-[AudioTrimmer.com].mp3" />
+    <None Remove="Content\swordslash.mp3" />
+    <None Remove="Content\warioFire.png" />
+    <None Remove="Content\wario-fire.png" />
+    <None Remove="Content\ImageData\itemMagicalBoomerang.json" />
+    <None Remove="Content\ImageData\backroom.json" />
+    <None Remove="Content\ImageData\funMusicButton.json" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Icon.ico" />
+    <EmbeddedResource Include="Icon.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\.editorconfig" Link=".editorconfig" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="MonoGame.Framework.DesktopGL" Version="3.8.1.303" />
+    <PackageReference Include="MonoGame.Content.Builder.Task" Version="3.8.1.303" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.2" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Update="Content\DirectionalImageData\itemGroup.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\DirectionalImageData\linkAttack.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\DirectionalImageData\linkDamaged.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\DirectionalImageData\linkRun.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\DirectionalImageData\playerAttack.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\DirectionalImageData\playerMove.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\DirectionalImageData\playerDamaged.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\doors.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\BasicDoor.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\bowserWalking.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\inventoryBoomerang.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\key.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\lockedDoorH.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\lockedDoorV.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\lockedBlock.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\SlotHighlight.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\brickBlock.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\Credits.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\inventoryBoomerang.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\TitleScreen.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\SlotHighlight.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\brickBlock.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\cloudBlock3.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\goomba2.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\Heart.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\MapHUDLink.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\MapPauseBackground.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\MapPauseDown.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\MapPauseUp.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\MapPauseRight.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\MapPauseLink.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\MapPauseLeft.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\MapPauseTile.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\MapHUDTile.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\itemBoomerang.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\BowserFire.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\itemFire.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\itemGroup.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\mysteryBlock2.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\plant.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\stoneBlock.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\testJsonOne">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\testJsonOne.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\triforce.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\InventoryLayoutDisplay.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\itemLayoutDisplay.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\ItemLayoutDisplay.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\inventoryDisplay.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\itemSpriteSheet2.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\itemStar.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\inventoryFire.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\inventoryBoomerang.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="Content\ImageData\itemMagicWand.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Remove="Content\ImageData\backroom.json" />
+    <Content Remove="Content\ImageData\funMusicButton.json" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Content\ImageData\hudBackground.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Content\ImageData\transBlockVertical">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Content\ImageData\transBlockHorizontal">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Content\ImageData\Empty.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Content\ImageData\UIHeartEmpty.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Content\ImageData\UIHeartFull.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Content\ImageData\rupee.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Content\ImageData\blankBlock2.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <None Update="Content\LevelData\entryLevel.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+
+    <None Update="Content\LevelData\WWel_level.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+
+    <None Update="Content\LevelData\Wel_level.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+
+    <None Update="Content\LevelData\ENel_level.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+
+    <None Update="Content\LevelData\Eel_level.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+
+    <None Update="Content\LevelData\NNEEeL_level.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+
+    <None Update="Content\LevelData\NNEENel_level.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+
+    <None Update="Content\LevelData\NNEESel_level.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+
+    <None Update="Content\LevelData\NNNel_level.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+
+    <None Update="Content\LevelData\Nel_level.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+
+    <None Update="Content\LevelData\NNEel_level.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+
+    <None Update="Content\LevelData\NNel_level.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+
+    <None Update="Content\LevelData\NNWeL_level.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <Content Include="Content\ImageData\transBlock.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Content\ImageData\evilPeach.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Content\ImageData\peachFire2.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Content\ImageData\peachWitch.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Content\ImageData\warioEnemy.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Content\ImageData\squidEnemy.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Content\ImageData\blueGoomba.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Content\ImageData\ink.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Content\ImageData\grayGoomba.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Content\LevelData\SWel_level.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Content\ImageData\cloudMonster.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Content\Peach Sound Effect.mp3" />
+    <Content Include="Content\ImageData\itemStarRainbow.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Content\ImageData\itemFirework.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Remove="RoomHall.cs" />
+    <Compile Remove="RoomPretty.cs" />
+    <Compile Remove="ItemLadder.cs" />
+    <Compile Remove="ItemArrow.cs" />
+    <Compile Remove="ItemClock.cs" />
+    <Compile Remove="ItemRedCandle.cs" />
+    <Compile Remove="ItemMagicalBoomerang.cs" />
+    <Compile Remove="ItemMushroom.cs" />
+    <Compile Remove="ItemSword.cs" />
+    <Compile Remove="MainRooms.cs" />
+    <Compile Remove="Content\iRoom.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Update="InventoryDisplay.cs">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Condition=" '$(EnableDefaultCompileItems)' == 'true' " Update="InventoryTracker.cs">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+  </ItemGroup>
+  <Target Name="RestoreDotnetTools" BeforeTargets="Restore">
+    <Message Text="Restoring dotnet tools" Importance="High" />
+    <Exec Command="dotnet tool restore" />
+  </Target>
+</Project>

@@ -1,0 +1,8 @@
+- Not making fields readonly when they are not updated
+- Using doesn't need to encapsulate the writers entire block
+- Not using the simplified new expression (decided to silence this since it makes code confusing
+- Not using simplified object initilization when we are setting a property after creating an object
+- Not adding accesibility modifiers
+- Not having getter and setter methods for public / protected fields
+- Not having consitency between parameter and the field the parameter is being assigned to
+- Not matching interface parameter names and the implementor method parameter names

@@ -1,0 +1,22 @@
+{
+  "backgroundFile": "backroom",
+  "levelName": "NNEESel_level",
+  "northDoor": "NNEEeL_level",
+  "southDoor": "none",
+  "westDoor": "none",
+  "eastDoor": "none",
+
+  "northLock": "false",
+  "southLock": "false",
+  "westLock": "false",
+  "eastLock": "false",
+
+  "location": "1600, -480",
+  "entities": [
+        {
+            "gameObject": "StarPickup",
+            "location": "405, 140"
+        }
+    ]
+
+}

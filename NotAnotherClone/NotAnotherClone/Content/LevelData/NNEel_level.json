@@ -1,0 +1,103 @@
+{
+  "backgroundFile": "backroom",
+  "levelName": "NNEeL_level",
+  "northDoor": "none",
+  "southDoor": "none",
+  "westDoor": "NNel_level",
+  "eastDoor": "NNEEeL_level",
+
+  "northLock": "false",
+  "southLock": "false",
+  "westLock": "false",
+  "eastLock": "false",
+
+  "location": "800, -960",
+
+  "entities": [
+    {
+      "gameObject": "BlockTransparent",
+      "location": "188, 64"
+    },
+    {
+      "gameObject": "BlockTransparent",
+      "location": "188, 128"
+    },
+    {
+      "gameObject": "BlockTransparent",
+      "location": "316, 128"
+    },
+    {
+      "gameObject": "BlockTransparent",
+      "location": "380, 128"
+    },
+    {
+      "gameObject": "BlockTransparent",
+      "location": "444, 128"
+    },
+    {
+      "gameObject": "BlockTransparent",
+      "location": "508, 128"
+    },
+    {
+      "gameObject": "BlockTransparent",
+      "location": "188, 192"
+    },
+    {
+      "gameObject": "BlockTransparent",
+      "location": "188, 256"
+    },
+    {
+      "gameObject": "BlockTransparent",
+      "location": "188, 320"
+    },
+    {
+      "gameObject": "BlockTransparent",
+      "location": "252, 320"
+    },
+    {
+      "gameObject": "BlockTransparent",
+      "location": "316, 320"
+    },
+    {
+      "gameObject": "BlockTransparent",
+      "location": "380, 320"
+    },
+    {
+      "gameObject": "BlockTransparent",
+      "location": "508, 320"
+    },
+    {
+      "gameObject": "BlockTransparent",
+      "location": "508, 384"
+    },
+    {
+      "gameObject": "BlockTransparent",
+      "location": "508, 192"
+    },
+    {
+      "gameObject": "BlockTransparent",
+      "location": "508, 256"
+    },
+    {
+      "gameObject": "EnemyGoomba",
+      "location": "328, 388"
+    },
+    {
+      "gameObject": "EnemyGoomba",
+      "location": "268, 88"
+    },
+    {
+      "gameObject": "EnemyPlant",
+      "location": "316, 188"
+    },
+    {
+      "gameObject": "EnemyPlant",
+      "location": "416, 188"
+    },
+    {
+      "gameObject": "StarPickup",
+      "location": "405, 110"
+    }
+  ]
+
+}

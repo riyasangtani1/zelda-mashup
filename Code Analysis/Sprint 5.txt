@@ -1,0 +1,91 @@
+Post "Item Bug Fixes"
+	Maintainability Index: 84
+	Cyclomatic Complexity: 782
+	Depth of Inheritance: 4
+	Class Coupling: 192
+	Lines of Source Code: 4935
+	Lines of Executable Code: 1424
+	
+Post "Updates from before"
+	Maintainability Index: 84
+	Cyclomatic Complexity: 789
+	Depth of Inheritance: 4
+	Class Coupling: 197
+	Lines of Source Code: 5039
+	Lines of Executable Code: 1452
+
+Post "Pickup System + Cleaning up UI"
+	Maintainability Index: 84
+	Cyclomatic Complexity: 781
+	Depth of Inheritance: 4
+	Class Coupling: 191
+	Lines of Source Code: 4969
+	Lines of Executable Code: 1446
+	
+
+Post "Removing Magic variables"
+	Maintainability Index: 84
+	Cyclomatic Complexity: 781
+	Depth of Inheritance: 4
+	Class Coupling: 191
+	Lines of Source Code: 5016
+	Lines of Executable Code: 1456
+
+Post "Adding base functionality of score"
+	Maintainability Index: 84
+	Cyclomatic Complexity: 789
+	Depth of Inheritance: 4
+	Class Coupling: 194
+	Lines of Source Code: 5071
+	Lines of Executable Code: 1475
+
+Post "Title Screen"
+	Maintainability Index: 84
+	Cyclomatic Complexity: 798
+	Depth of Inheritance: 4
+	Class Coupling: 197
+	Lines of Source Code: 5138
+	Lines of Executable Code: 1496
+	
+Post "Adding Win Screen / State"
+	Maintainability Index: 84
+	Cyclomatic Complexity: 817
+	Depth of Inheritance: 4
+	Class Coupling: 203
+	Lines of Source Code: 5257
+	Lines of Executable Code: 1515
+
+Post "Adding more sound effects"
+	Maintainability Index: 84
+	Cyclomatic Complexity: 824
+	Depth of Inheritance: 4
+	Class Coupling: 204
+	Lines of Source Code: 5381
+	Lines of Executable Code: 1560
+
+Post "General Changes 1"
+	Maintainability Index: 84
+	Cyclomatic Complexity: 831
+	Depth of Inheritance: 4
+	Class Coupling: 203
+	Lines of Source Code: 5398
+	Lines of Executable Code: 1571
+	
+Post "Cleaning Up"
+	Maintainability Index: 84
+	Cyclomatic Complexity: 817
+	Depth of Inheritance: 4
+	Class Coupling: 199
+	Lines of Source Code: 5194
+	Lines of Executable Code: 1527
+	
+Post "Doors and Keys"
+    Maintainability Index: 84
+	Cyclomatic Complexity: 837
+	Depth of Inheritance: 4
+	Class Coupling: 201
+	Lines of Source Code: 5350
+	Lines of Executable Code: 1564
+	
+Code Analysis Remarks:
+Overall, our project final started to show the benefits of our design as we were able to add a great deal of functionality this sprint without dramatically increasing any of our metrics. No metric increased more then by a relativly small amount compared to the rest of our prior sprints.

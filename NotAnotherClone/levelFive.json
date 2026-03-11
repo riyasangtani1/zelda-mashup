@@ -1,0 +1,20 @@
+{
+    "backgroundFile": "backroom",
+    "levelName": "levelFive",
+    "northDoor": "none",
+    "southDoor": "levelFour",
+    "westDoor": "none",
+    "eastDoor": "none",
+    "location": "2400, -480",
+    "entities": [
+        {
+            "gameObject": "EnemyPlant",
+            "location": "260, 250"
+        },
+        {
+            "gameObject": "ItemHeart",
+            "location": "410, 150"
+        }
+    ]
+
+}

@@ -1,0 +1,82 @@
+Post "Death Screen + Pause Screen + Heatlh Display"
+	Maintainability Index: 85
+	Cyclomatic Complexity: 617
+	Depth of Inheritance: 4
+	Class Coupling: 159
+	Lines of Source Code: 3568
+	Lines of Executable Code: 1003
+	
+Post "Sound Effects"
+	Maintainability Index: 85
+	Cyclomatic Complexity: 654
+	Depth of Inheritance: 4
+	Class Coupling: 172
+	Lines of Source Code: 3932
+	Lines of Executable Code: 1109
+	
+Post "Adding New Levels 1"
+	Maintainability Index: 85
+	Cyclomatic Complexity: 654
+	Depth of Inheritance: 4
+	Class Coupling: 172
+	Lines of Source Code: 3932
+	Lines of Executable Code: 1109
+	
+Post "Adding Map"
+	Maintainability Index: 85
+	Cyclomatic Complexity: 678
+	Depth of Inheritance: 4
+	Class Coupling: 175
+	Lines of Source Code: 4227
+	Lines of Executable Code: 1202
+
+Post "Item Layout"
+	Maintainability Index: 85
+	Cyclomatic Complexity: 688
+	Depth of Inheritance: 4
+	Class Coupling: 178
+	Lines of Source Code: 4333
+	Lines of Executable Code: 1229
+	
+Post "Adding Collectables "
+	Maintainability Index: 85
+	Cyclomatic Complexity: 718
+	Depth of Inheritance: 4
+	Class Coupling: 182
+	Lines of Source Code: 4480
+	Lines of Executable Code: 1269
+	
+Post "Adding New Levels"
+	Maintainability Index: 85
+	Cyclomatic Complexity: 724
+	Depth of Inheritance: 4
+	Class Coupling: 184
+	Lines of Source Code: 4489
+	Lines of Executable Code: 1275
+	
+Post "Adding New Enemies"
+	Maintainability Index: 85
+	Cyclomatic Complexity: 740
+	Depth of Inheritance: 4
+	Class Coupling: 187
+	Lines of Source Code: 4622
+	Lines of Executable Code: 1318
+	
+Post "Adding Inventory System"
+	Maintainability Index: 84
+	Cyclomatic Complexity: 771
+	Depth of Inheritance: 4
+	Class Coupling: 187
+	Lines of Source Code: 4857
+	Lines of Executable Code: 1429
+	
+Post "Adding Inventory System Part 2"
+	Maintainability Index: 84
+	Cyclomatic Complexity: 799
+	Depth of Inheritance: 4
+	Class Coupling: 191
+	Lines of Source Code: 5015
+	Lines of Executable Code: 1456
+	
+Code Analysis Remarks:
+Overall, despite adding almost 1,500 lines of source code we have only dropped a single point in our maintainability index and kept our depth of inheritance at 4. Furthermore we stayed under 50 new class couplings which is good since that means we have a lower average amount then compared the the four sprints combined. Overall, despite having some drops in code quality as we near the end of the semester we prevented the quality from dropping a signifigant amount.

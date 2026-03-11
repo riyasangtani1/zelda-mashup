@@ -1,0 +1,61 @@
+{
+  "backgroundFile": "backroom",
+  "levelName": "WWel_level",
+  "northDoor": "none",
+  "southDoor": "none",
+  "westDoor": "none",
+  "eastDoor": "Wel_level",
+
+  "northLock": "false",
+  "southLock": "false",
+  "westLock": "false",
+  "eastLock": "false",
+
+  "location": "-1600, 0",
+  "entities": [
+    {
+      "gameObject": "BlockStone",
+      "location": "252, 128"
+    },
+    {
+      "gameObject": "BlockStone",
+      "location": "316, 192"
+    },
+    {
+      "gameObject": "BlockStone",
+      "location": "380, 256"
+    },
+    {
+      "gameObject": "BlockStone",
+      "location": "444, 320"
+    },
+    {
+      "gameObject": "EnemyPlant",
+      "location": "260, 250"
+    },
+    {
+      "gameObject": "EnemyWario",
+      "location": "650, 250"
+    },
+    {
+      "gameObject": "EnemyWario",
+      "location": "350, 65"
+    },
+    {
+      "gameObject": "EnemyPlant",
+      "location": "350, 65"
+    },
+    {
+      "gameObject": "EnemyPlant",
+      "location": "450, 65"
+    },
+    {
+      "gameObject": "ItemRupee",
+      "location": "350, 65"
+    },
+    {
+      "gameObject": "ItemRupee",
+      "location": "100, 250"
+    }
+  ]
+}

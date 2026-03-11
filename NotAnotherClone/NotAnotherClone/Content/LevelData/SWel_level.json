@@ -1,0 +1,52 @@
+{
+  "backgroundFile": "backroom",
+  "levelName": "SWel_level",
+  "northDoor": "Wel_Level",
+  "southDoor": "none",
+  "westDoor": "none",
+  "eastDoor": "none",
+
+  "northLock": "false",
+  "southLock": "false",
+  "westLock": "false",
+  "eastLock": "false",
+
+  "location": "-800, 480",
+  "entities": [
+    {
+      "gameObject": "ItemHeart",
+      "location": "400, 100"
+    },
+    {
+      "gameObject": "BlockCloud",
+      "location": "350, 200"
+    },
+    {
+      "gameObject": "BlockCloud",
+      "location": "150, 200"
+    },
+    {
+      "gameObject": "BlockCloud",
+      "location": "550, 200"
+    },
+    {
+      "gameObject": "EnemyCloudMonster",
+      "location": "400, 400"
+    },
+    {
+      "gameObject": "EnemyCloudMonster",
+      "location": "100, 400"
+    },
+    {
+      "gameObject": "EnemyCloudMonster",
+      "location": "600, 400"
+    },
+    {
+      "gameObject": "WandPickup",
+      "location": "300, 380"
+    }
+
+
+  ]
+
+}

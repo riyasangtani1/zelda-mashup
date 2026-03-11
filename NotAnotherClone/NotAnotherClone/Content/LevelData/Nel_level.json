@@ -1,0 +1,94 @@
+{
+  "backgroundFile": "backroom",
+  "levelName": "Nel_level",
+  "northDoor": "NNel_level",
+  "southDoor": "entryLevel",
+  "westDoor": "none",
+  "eastDoor": "none",
+
+  "northLock": "false",
+  "southLock": "false",
+  "westLock": "false",
+  "eastLock": "false",
+
+  "location": "0, -480",
+  "entities": [
+    {
+      "gameObject": "BlockBrick",
+      "location": "252, 64"
+    },
+    {
+      "gameObject": "BlockBrick",
+      "location": "252, 128"
+    },
+    {
+      "gameObject": "BlockBrick",
+      "location": "252, 192"
+    },
+    {
+      "gameObject": "BlockBrick",
+      "location": "252, 256"
+    },
+    {
+      "gameObject": "BlockBrick",
+      "location": "252, 320"
+    },
+    {
+      "gameObject": "BlockBrick",
+      "location": "252, 384"
+    },
+    {
+      "gameObject": "BlockBrick",
+      "location": "450, 64"
+    },
+    {
+      "gameObject": "BlockBrick",
+      "location": "450, 128"
+    },
+    {
+      "gameObject": "BlockBrick",
+      "location": "514, 128"
+    },
+    {
+      "gameObject": "BlockBrick",
+      "location": "578, 128"
+    },
+    {
+      "gameObject": "BlockBrick",
+      "location": "578, 192"
+    },
+    {
+      "gameObject": "BlockBrick",
+      "location": "450, 320"
+    },
+    {
+      "gameObject": "BlockBrick",
+      "location": "514, 320"
+    },
+    {
+      "gameObject": "BlockBrick",
+      "location": "578, 320"
+    },
+    {
+      "gameObject": "BlockBrick",
+      "location": "578, 256"
+    },
+    {
+      "gameObject": "BlockBrick",
+      "location": "450, 384"
+    },
+    {
+      "gameObject": "EnemyPeach",
+      "location": "336, 100"
+    },
+    {
+      "gameObject": "EnemyGoomba",
+      "location": "528, 256"
+    },
+    {
+      "gameObject": "EnemyPlant",
+      "location": "408, 96"
+    }
+  ]
+
+}

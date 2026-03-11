@@ -1,0 +1,9 @@
+{
+  "spriteFile": "tiles",
+  "padding": 0,
+  "width": 18,
+  "height": 17,
+  "pixelsPerUnit": 0.25,
+  "startWidth": 207,
+  "startHeight": 22
+}

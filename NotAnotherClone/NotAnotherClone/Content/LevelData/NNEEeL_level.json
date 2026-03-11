@@ -1,0 +1,98 @@
+{
+  "backgroundFile": "backroom",
+  "levelName": "NNEEeL_level",
+  "northDoor": "NNEENel_level",
+  "southDoor": "NNEESel_level",
+  "westDoor": "NNEel_level",
+  "eastDoor": "none",
+
+  "northLock": "false",
+  "southLock": "false",
+  "westLock": "false",
+  "eastLock": "false",
+
+  "location": "1600, -960",
+    "entities": [
+        {
+            "gameObject": "BlockBrick",
+            "location": "188, 128"
+        },
+        {
+            "gameObject": "BlockBrick",
+            "location": "252, 128"
+        },
+        {
+            "gameObject": "BlockBrick",
+            "location": "316, 128"
+        },
+        {
+            "gameObject": "BlockBrick",
+            "location": "380, 128"
+        },
+        {
+            "gameObject": "BlockBrick",
+            "location": "444, 128"
+        },
+        {
+            "gameObject": "BlockBrick",
+            "location": "508, 128"
+        },
+        {
+            "gameObject": "BlockBrick",
+            "location": "188, 192"
+        },
+        {
+            "gameObject": "BlockBrick",
+            "location": "188, 256"
+        },
+        {
+            "gameObject": "BlockBrick",
+            "location": "188, 320"
+        },
+        {
+            "gameObject": "BlockBrick",
+            "location": "252, 320"
+        },
+        {
+            "gameObject": "BlockBrick",
+            "location": "316, 320"
+        },
+        {
+            "gameObject": "BlockBrick",
+            "location": "380, 320"
+        },
+        {
+            "gameObject": "BlockBrick",
+            "location": "444, 320"
+        },
+        {
+            "gameObject": "BlockBrick",
+            "location": "508, 320"
+        },
+        {
+            "gameObject": "BlockBrick",
+            "location": "508, 192"
+        },
+        {
+            "gameObject": "BlockBrick",
+            "location": "508, 256"
+        },
+        {
+            "gameObject": "EnemyPeach",
+            "location": "130, 100"
+        },
+        {
+            "gameObject": "EnemyPeach",
+            "location": "600, 100"
+        },
+        {
+            "gameObject": "ItemHeart",
+            "location": "400, 100"
+        },
+        {
+            "gameObject": "ItemHeart",
+            "location": "350, 100"
+        }
+    ]
+
+}

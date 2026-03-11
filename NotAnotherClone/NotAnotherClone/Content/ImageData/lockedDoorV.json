@@ -1,0 +1,9 @@
+{
+  "spriteFile": "doors",
+  "padding": 0,
+  "width": 16,
+  "height": 32,
+  "pixelsPerUnit": 0.25,
+  "startWidth": 0,
+  "startHeight": 16
+}

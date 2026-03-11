@@ -1,0 +1,37 @@
+{
+  "backgroundFile": "backroom",
+  "levelName": "NNeL_level",
+  "northDoor": "NNNel_level",
+  "southDoor": "Nel_level",
+  "westDoor": "NNWel_level",
+  "eastDoor": "NNEel_level",
+ 
+  "northLock": "false",
+  "southLock": "false",
+  "westLock": "false",
+  "eastLock": "false",
+
+  "location": "0, -960",
+  "entities": [
+    {
+      "gameObject": "BlockBrick",
+      "location": "252, 128"
+    },
+    {
+      "gameObject": "BlockBrick",
+      "location": "252, 320"
+    },
+    {
+      "gameObject": "BlockBrick",
+      "location": "450, 128"
+    },
+    {
+      "gameObject": "BlockBrick",
+      "location": "450, 320"
+    },
+    {
+      "gameObject": "EnemySquid",
+      "location": "405, 110"
+    }
+  ]
+}

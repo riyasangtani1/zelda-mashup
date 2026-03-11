@@ -1,0 +1,86 @@
+{
+  "backgroundFile": "backroom",
+  "levelName": "NNWeL_level",
+  "northDoor": "none",
+  "southDoor": "none",
+  "westDoor": "none",
+  "eastDoor": "NNel_level",
+
+  "northLock": "false",
+  "southLock": "false",
+  "westLock": "false",
+  "eastLock": "false",
+
+  "location": "-800, -960",
+  "entities": [
+        {
+            "gameObject": "BlockTransparent",
+            "location": "300, 64"
+        },
+        {
+            "gameObject": "BlockTransparent",
+            "location": "400, 64"
+        },
+        {
+            "gameObject": "BlockTransparent",
+            "location": "200, 128"
+        },
+        {
+            "gameObject": "BlockTransparent",
+            "location": "252, 352"
+        },
+        {
+            "gameObject": "BlockTransparent",
+            "location": "500, 128"
+        },
+        {
+            "gameObject": "BlockTransparent",
+            "location": "552, 352"
+        },
+        {
+            "gameObject": "BlockTransparent",
+            "location": "415, 378"
+        },
+        {
+            "gameObject": "BlockTransparent",
+            "location": "151, 312"
+        },
+        {
+            "gameObject": "BlockTransparent",
+            "location": "515, 278"
+        },
+        {
+            "gameObject": "BlockTransparent",
+            "location": "275, 178"
+        },
+        {
+            "gameObject": "ItemHeart",
+            "location": "100, 200"
+        },
+        {
+            "gameObject": "ItemRupee",
+            "location": "100, 240"
+        },
+        {
+            "gameObject": "EnemyPlant",
+            "location": "100, 200"
+        },
+        {
+            "gameObject": "EnemyPlant",
+            "location": "415, 300"
+        },
+        {
+            "gameObject": "EnemyGoomba",
+            "location": "300, 256"
+        },
+        {
+            "gameObject": "EnemySquid",
+            "location": "405, 140"
+        },
+        {
+            "gameObject": "ItemRupee",
+            "location": "100, 240"
+        }
+    ]
+
+}

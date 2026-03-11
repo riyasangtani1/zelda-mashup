@@ -1,0 +1,38 @@
+﻿{
+  "backgroundFile": "test",
+  "levelName": "entryLevel",
+  "northDoor": "Nel_level",
+  "southDoor": "none",
+  "westDoor": "Wel_level",
+  "eastDoor": "Eel_level",
+
+  "northLock": "true",
+  "southLock": "false",
+  "westLock": "true",
+  "eastLock": "false",
+
+  "location": "0, 0",
+  "entities": [
+    {
+      "gameObject": "ItemKey",
+      "location": "330, 380"
+    },
+    {
+      "gameObject": "ItemKey",
+      "location": "330, 200"
+    },
+    {
+      "gameObject": "ItemRupee",
+      "location": "180, 110"
+    },
+    {
+      "gameObject": "Link",
+      "location": "400, 380"
+    },
+    {
+      "gameObject": "BoomerangPickup",
+      "location": "600, 380"
+    }
+  ]
+}
+

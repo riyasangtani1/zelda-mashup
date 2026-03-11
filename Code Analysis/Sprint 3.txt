@@ -1,0 +1,87 @@
+Post "Added IDamagable class and player projectile attack"
+	Maintainability Index: 86
+	Cyclomatic Complexity: 583
+	Depth of Inheritance: 3
+	Class Coupling: 121
+	Lines of Source Code: 2966
+	Lines of Executable Code: 882
+
+Post "Refactored Game Objects"
+	Maintainability Index: 85
+	Cyclomatic Complexity: 468
+	Depth of Inheritance: 3
+	Class Coupling: 121
+	Lines of Source Code: 2551
+	Lines of Executable Code: 724
+	
+Post "Removing Magic Constants"
+	Maintainability Index: 85
+	Cyclomatic Complexity: 476
+	Depth of Inheritance: 3
+	Class Coupling: 122
+	Lines of Source Code: 2582
+	Lines of Executable Code: 739
+	
+Post "Camera Mechanic"
+	Maintainability Index: 85
+	Cyclomatic Complexity: 481
+	Depth of Inheritance: 3
+	Class Coupling: 125
+	Lines of Source Code: 2631
+	Lines of Executable Code: 753
+	
+Post "Refactoring Controller"
+	Maintainability Index: 85
+	Cyclomatic Complexity: 483
+	Depth of Inheritance: 3
+	Class Coupling: 125
+	Lines of Source Code: 2635
+	Lines of Executable Code: 749
+	
+Post "Room-Swapping / Creation"
+	Maintainability Index: 85
+	Cyclomatic Complexity: 510
+	Depth of Inheritance: 3
+	Class Coupling: 137
+	Lines of Source Code: 2896
+	Lines of Executable Code: 810
+	
+Post "Room-Swapping Minor Fix"
+	Maintainability Index: 85
+	Cyclomatic Complexity: 513
+	Depth of Inheritance: 3
+	Class Coupling: 137
+	Lines of Source Code: 2906
+	Lines of Executable Code: 816
+	
+Post Graphics Fix and Rooms Added
+	Maintainability Index: 85
+	Cyclomatic Complexity: 523
+	Depth of Inheritance: 4
+	Class Coupling: 139
+	Lines of Source Code: 2963
+	Lines of Executable Code: 831
+	
+Post "Added Level Four"
+	Maintainability Index: 85
+	Cyclomatic Complexity: 523
+	Depth of Inheritance: 4
+	Class Coupling: 139
+	Lines of Source Code: 2961
+	Lines of Executable Code: 830
+	
+Post "Added Item Collisions"
+	Maintainability Index: 85
+	Cyclomatic Complexity: 523
+	Depth of Inheritance: 4
+	Class Coupling: 139
+	Lines of Source Code: 2961
+	Lines of Executable Code: 830
+	
+Trends:
+	Maintainability Index: Remains Constant
+	Cyclomatic Complexity: Decreases during refactoring otherwise has remained fairly constant
+	Depth of Inheritance: Has remained fairly constant except for one increase
+	Class Coupling: When Room-Swapping was added, it increased a fair bit but otherwise has been relatively stable
+	Lines of Source Code: Has increased every push that wasn't refactoring but still remains lower then when the sprint started
+	Lines of Executable Code: Has increased every push that wasn't refactoring but still remains lower then when the sprint started
